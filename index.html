@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartpack — Control Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=block" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="app">
+    <header id="top-bar" class="top-bar" aria-label="Barra superior"></header>
+
+    <aside id="sidebar" class="sidebar" aria-label="Navegación principal"></aside>
+
+    <main class="main">
+        <section id="kpi-section" class="kpi-section" aria-label="Indicadores clave"></section>
+
+        <section class="schedule-section" aria-label="Programación semanal">
+            <div class="schedule-section__header">
+                <h2 class="schedule-section__title">Programación Semanal</h2>
+                <div class="schedule-section__actions">
+                    <div class="week-selector">
+                        <button id="prev-week" class="icon-button" aria-label="Semana anterior">
+                            <span class="material-symbols-outlined">chevron_left</span>
+                        </button>
+                        <span id="week-range" class="week-selector__range"></span>
+                        <button id="next-week" class="icon-button" aria-label="Semana siguiente">
+                            <span class="material-symbols-outlined">chevron_right</span>
+                        </button>
+                    </div>
+                    <button id="reset-schedule" class="button button--small button--secondary" type="button">Restablecer</button>
+                </div>
+            </div>
+            <div class="schedule-section__body">
+                <table class="schedule-table">
+                    <thead>
+                        <tr id="schedule-head-row">
+                            <th class="schedule-table__tech-header">Técnico</th>
+                        </tr>
+                    </thead>
+                    <tbody id="schedule-body"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="analytics-footer" class="analytics-footer" aria-label="Resumen analítico"></section>
+    </main>
+
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
